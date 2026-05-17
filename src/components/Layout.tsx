@@ -2,6 +2,7 @@ import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useAuth } from "@/auth/AuthProvider";
 
 const navItems = [
+  { to: "/project", label: "Project" },
   { to: "/triangle", label: "Triangle" },
   { to: "/calculator", label: "nCr Calculator" },
   { to: "/benchmarks", label: "Benchmarks" },

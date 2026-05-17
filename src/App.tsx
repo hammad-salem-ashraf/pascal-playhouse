@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import Layout from "@/components/Layout";
 import Home from "@/pages/Home";
+import Project from "@/pages/Project";
 import Triangle from "@/pages/Triangle";
 import Calculator from "@/pages/Calculator";
 import Benchmarks from "@/pages/Benchmarks";
@@ -18,6 +19,7 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/project" element={<Project />} />
           <Route path="/triangle" element={<Triangle />} />
           <Route path="/calculator" element={<Calculator />} />
           <Route path="/benchmarks" element={<Benchmarks />} />
