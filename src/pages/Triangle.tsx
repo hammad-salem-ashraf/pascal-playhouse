@@ -148,7 +148,7 @@ export default function Triangle() {
         <>
           <div className="flex flex-wrap gap-2 mb-4">
             <button
-              onClick={() => setAnimate((a) => !a) || setAnimKey((k) => k + 1)}
+              onClick={() => { setAnimate((a) => !a); setAnimKey((k) => k + 1); }}
               className={`px-3 py-1.5 text-xs font-semibold rounded-lg ring-1 ring-black/10 ${
                 animate ? "bg-emerald-700 text-white" : "bg-white text-zinc-700"
               }`}
