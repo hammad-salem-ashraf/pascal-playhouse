@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import Layout from "@/components/Layout";
 import Home from "@/pages/Home";
+import Project from "@/pages/Project";
 import Triangle from "@/pages/Triangle";
 import Calculator from "@/pages/Calculator";
 import Benchmarks from "@/pages/Benchmarks";
