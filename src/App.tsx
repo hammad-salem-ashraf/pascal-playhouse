@@ -19,6 +19,7 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/project" element={<Project />} />
           <Route path="/triangle" element={<Triangle />} />
           <Route path="/calculator" element={<Calculator />} />
           <Route path="/benchmarks" element={<Benchmarks />} />
